@@ -1,0 +1,32 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local notes and drafts
+private-notes/
+drafts/
+*.tmp
+*.bak
+
+# Do not publish real invoices, exports, databases, logs, or model artifacts
+uploads/
+invoices/
+exports/
+reports/
+logs/
+models/
+*.pdf
+*.PDF
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Keep placeholder screenshots only if intentionally added
+!assets/screenshots/.gitkeep
